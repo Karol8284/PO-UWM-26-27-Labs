@@ -57,7 +57,7 @@ public class Motorcycle extends Car{
         this.year = year;
     }
 
-    public Motorcycle(int batteryCapacityWh, String manufacturer) {
-        super(batteryCapacityWh, manufacturer);
+    public Motorcycle(String manufacturer, String type) {
+        super(manufacturer,type);
     }
 }

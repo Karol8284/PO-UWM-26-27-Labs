@@ -6,7 +6,8 @@ public class Truck extends Car{
         return super.toString();
     }
 
-    public Truck(int batteryCapacityWh, String manufacturer) {
-        super(batteryCapacityWh, manufacturer);
+    public Truck(String manufacturer,
+                 String type) {
+        super(manufacturer, type);
     }
 }
