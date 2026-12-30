@@ -29,4 +29,7 @@ public class zad14 {
 
 ```
 
-zdaje mi się to czytelniejsze niż <img width="236" height="762" alt="image" src="https://github.com/user-attachments/assets/f431861b-e18e-4f6e-b3e3-80561f302c67" />
+###zdaje mi się to czytelniejsze niż 
+<img width="236" height="762" alt="image" src="https://github.com/user-attachments/assets/f431861b-e18e-4f6e-b3e3-80561f302c67" />
+
+nie chcę mi się przepisywać poprzednie labs oczywiście 
